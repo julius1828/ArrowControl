@@ -1,0 +1,5 @@
+name: ArrowControl
+version: 1.0
+main: me.leviansmp.arrowcontrol.ArrowControl
+api-version: '1.21'
+author: Leviansmp
